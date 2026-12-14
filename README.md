@@ -1,3 +1,5 @@
+<img src="https://github.com/bundle-direct.png" alt="Bundle" width="64" height="64">
+
 # direct.bundle:bundle-sdk (Kotlin / Java)
 
 The official Bundle SDK for Kotlin and Java (JVM 17+, Android). Guides: https://bundle.direct/developers/sdks
